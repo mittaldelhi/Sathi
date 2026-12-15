@@ -1,0 +1,9 @@
+.local/
+node_modules/
+
+.env*
+.vercel/
+*.docx
+*.sqlite*
+*.ndjson
+*.log

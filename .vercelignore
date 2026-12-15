@@ -1,0 +1,8 @@
+.local/
+.env*
+node_modules/
+tests/
+*.docx
+~$*
+ROADMAP.md
+DEPLOYMENT.md
