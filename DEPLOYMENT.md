@@ -1,4 +1,10 @@
-# Run Saath locally and prepare a Vercel preview
+# Run Saath locally and deploy through GitHub
+
+## Production updates
+
+The [Sathi repository](https://github.com/mittaldelhi/Sathi) is connected to the Vercel project `sathi`. A push to `main` triggers a production deployment at [sathi-xi-two.vercel.app](https://sathi-xi-two.vercel.app/). Check the Vercel status on the GitHub commit and match its SHA to the current production deployment.
+
+After configuring the database and email settings below, redeploy and check that a signed-out request to `/api/state` returns HTTP 401. A 503 indicates the backend is unavailable. Confirm registration and recovery with a test inbox before inviting members.
 
 ## Local review
 
